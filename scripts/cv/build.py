@@ -523,8 +523,8 @@ def edit_text(xml):
         return "https://github.com/" + repo + "/pulls?q=is%3Apr+author%3ABenMacha"
 
     upstream = [
-        ("symfony", "#000000", "Symfony", ["symfony/symfony"], [(rel("rIdUpSymfony", "https://github.com/symfony/symfony"), "github.com/symfony/symfony"), (rel("rIdPrSymfony", pr_list("symfony/symfony")), "mes pull requests")],
-         "Security, Messenger, Cache, Form, RateLimiter ; 2 correctifs repris par Nicolas Grekas à partir de mes pull requests (#67725, #67726)"),
+        ("symfony", "#000000", "Symfony", ["symfony/symfony", "symfony/ai", "symfony/symfony-docs"], [(rel("rIdUpSymfony", "https://github.com/symfony/symfony"), "github.com/symfony/symfony"), (rel("rIdPrSymfony", pr_list("symfony/symfony")), "mes pull requests")],
+         "Security, Messenger, Cache, Form, RateLimiter, Lock, Scheduler, Workflow, Symfony AI (Anthropic), documentation ; 2 correctifs repris par Nicolas Grekas à partir de mes pull requests (#67725, #67726)"),
         ("apiplatform", "#374151", "API Platform", ["api-platform/core", "api-platform/api-platform"], [(rel("rIdUpApi", "https://github.com/api-platform/core"), "github.com/api-platform/core"), (rel("rIdPrApi", pr_list("api-platform/core")), "mes pull requests")],
          "Doctrine, sérialiseur, GraphQL, Laravel ; installateur api-platform/api-platform"),
         ("caddy", "#1f88c0", "Caddy", ["caddyserver/caddy"], [(rel("rIdUpCaddy", "https://github.com/caddyserver/caddy"), "github.com/caddyserver/caddy"), (rel("rIdPrCaddy", pr_list("caddyserver/caddy")), "mes pull requests")],

@@ -46,7 +46,7 @@ export interface UpstreamProject {
 }
 
 export const upstreamProjects: UpstreamProject[] = [
-  { id: 'symfony', name: 'Symfony', repos: ['symfony/symfony'], url: 'https://github.com/symfony/symfony', logo: 'symfony' },
+  { id: 'symfony', name: 'Symfony', repos: ['symfony/symfony', 'symfony/ai', 'symfony/symfony-docs'], url: 'https://github.com/symfony', logo: 'symfony' },
   { id: 'apiplatform', name: 'API Platform', repos: ['api-platform/core', 'api-platform/api-platform'], url: 'https://github.com/api-platform', logo: 'apiplatform' },
   { id: 'caddy', name: 'Caddy', repos: ['caddyserver/caddy'], url: 'https://github.com/caddyserver/caddy', logo: 'caddy' },
   { id: 'ting', name: 'Ting', repos: ['ccmbenchmark/ting'], url: 'https://github.com/ccmbenchmark/ting', logo: 'database' },
@@ -122,7 +122,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-11-29'
+export const updatedAt = '2026-11-30'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -300,6 +300,149 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-10-31T21:34:34Z",
     "closedAt": null,
     "createdAt": "2026-10-31T20:57:25Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68579,
+    "title": "[Workflow] Fix linkStyle indexes in MermaidDumper when arcs are merged",
+    "url": "https://github.com/symfony/symfony/pull/68579",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:19Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68578,
+    "title": "[Workflow] Fix GuardListener without a role hierarchy",
+    "url": "https://github.com/symfony/symfony/pull/68578",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:12Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68577,
+    "title": "[Workflow] Pass the context to getMarking() in TraceableWorkflow",
+    "url": "https://github.com/symfony/symfony/pull/68577",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:05Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68576,
+    "title": "[Lock] Fix CombinedStore refusing a TTL of one second",
+    "url": "https://github.com/symfony/symfony/pull/68576",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:52Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68575,
+    "title": "[Lock] Keep the fractional part of the TTL in DoctrineDbalStore",
+    "url": "https://github.com/symfony/symfony/pull/68575",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:46Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68574,
+    "title": "[Scheduler] Accept extra whitespace in hashed cron expressions",
+    "url": "https://github.com/symfony/symfony/pull/68574",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:43:29Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68573,
+    "title": "[Scheduler] Fix multi-unit frequencies drifting across DST changes",
+    "url": "https://github.com/symfony/symfony/pull/68573",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:43:22Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3076,
+    "title": "[Platform][Anthropic] Throw ContentFilterException when a response is refused before any text",
+    "url": "https://github.com/symfony/ai/pull/3076",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T07:11:08Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3074,
+    "title": "[Platform][Anthropic] Add claude-fable-5-2 to the model catalog",
+    "url": "https://github.com/symfony/ai/pull/3074",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
+    "number": 23533,
+    "title": "[Lock] Fix the MongoDbStore options precedence and write concern",
+    "url": "https://github.com/symfony/symfony-docs/pull/23533",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:32Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
+    "number": 23532,
+    "title": "[Clock] Assign the clock returned by withTimeZone()",
+    "url": "https://github.com/symfony/symfony-docs/pull/23532",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:26Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
+    "number": 23531,
+    "title": "[Scheduler] Fix some code examples",
+    "url": "https://github.com/symfony/symfony-docs/pull/23531",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:20Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
+    "number": 23530,
+    "title": "[Workflow] Fix configuration examples",
+    "url": "https://github.com/symfony/symfony-docs/pull/23530",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:13Z"
   },
   {
     "repo": "api-platform/core",
@@ -598,7 +741,7 @@ export const packages: Package[] = [
     "description": "A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API",
     "url": "https://packagist.org/packages/benmacha/audit-bundle",
     "repository": "https://github.com/BenMacha/audit-bundle",
-    "downloads": 6
+    "downloads": 7
   },
   {
     "name": "benmacha/templatebundle",

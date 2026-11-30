@@ -15,7 +15,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const AUTHOR = 'BenMacha'
-const REPOS = ['symfony/symfony', 'api-platform/core', 'api-platform/api-platform', 'caddyserver/caddy', 'ccmbenchmark/ting']
+const REPOS = ['symfony/symfony', 'symfony/ai', 'symfony/symfony-docs', 'api-platform/core', 'api-platform/api-platform', 'caddyserver/caddy', 'ccmbenchmark/ting']
 const PACKAGES = ['benmacha/diagram-bundle', 'benmacha/mousetracker', 'benmacha/audit-bundle', 'benmacha/templatebundle']
 const FILE = fileURLToPath(new URL('../data/opensource.ts', import.meta.url))
 const START = '// <generated> — written by scripts/update-opensource.mjs, do not edit by hand'
