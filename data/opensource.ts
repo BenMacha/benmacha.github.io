@@ -544,6 +544,50 @@ export const pullRequests: PullRequest[] = [
     "createdAt": "2026-11-01T09:05:47Z"
   },
   {
+    "repo": "api-platform/core",
+    "number": 8904,
+    "title": "fix(laravel): ignore a non-string JSON:API include parameter",
+    "url": "https://github.com/api-platform/core/pull/8904",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:33Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8903,
+    "title": "fix(laravel): alias the joins of nested OrderFilter properties",
+    "url": "https://github.com/api-platform/core/pull/8903",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:26Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8902,
+    "title": "fix(laravel): ignore non-string values in DateFilter",
+    "url": "https://github.com/api-platform/core/pull/8902",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:20Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8901,
+    "title": "fix(laravel): return the related item of a BelongsTo link",
+    "url": "https://github.com/api-platform/core/pull/8901",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:14Z"
+  },
+  {
     "repo": "api-platform/api-platform",
     "number": 3023,
     "title": "fix: print the release version",
