@@ -127,6 +127,83 @@ export const updatedAt = '2026-11-30'
 export const pullRequests: PullRequest[] = [
   {
     "repo": "symfony/symfony",
+    "number": 68575,
+    "title": "[Lock] Keep the fractional part of the TTL in DoctrineDbalStore",
+    "url": "https://github.com/symfony/symfony/pull/68575",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:22:49Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:46Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68573,
+    "title": "[Scheduler] Fix multi-unit frequencies drifting across DST changes",
+    "url": "https://github.com/symfony/symfony/pull/68573",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:16:36Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:43:22Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68577,
+    "title": "[Workflow] Pass the context to getMarking() in TraceableWorkflow",
+    "url": "https://github.com/symfony/symfony/pull/68577",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:13:25Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:05Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68579,
+    "title": "[Workflow] Fix linkStyle indexes in MermaidDumper when arcs are merged",
+    "url": "https://github.com/symfony/symfony/pull/68579",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:04:50Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:19Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68578,
+    "title": "[Workflow] Fix GuardListener without a role hierarchy",
+    "url": "https://github.com/symfony/symfony/pull/68578",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:04:50Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:45:12Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68576,
+    "title": "[Lock] Fix CombinedStore refusing a TTL of one second",
+    "url": "https://github.com/symfony/symfony/pull/68576",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:04:50Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:52Z"
+  },
+  {
+    "repo": "symfony/symfony",
+    "number": 68574,
+    "title": "[Scheduler] Accept extra whitespace in hashed cron expressions",
+    "url": "https://github.com/symfony/symfony/pull/68574",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-11-30T13:04:50Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:43:29Z"
+  },
+  {
+    "repo": "symfony/symfony",
     "number": 67699,
     "title": "[Form] Validate the collection entries that keep_as_list doesn't need to renumber",
     "url": "https://github.com/symfony/symfony/pull/67699",
@@ -300,83 +377,6 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-10-31T21:34:34Z",
     "closedAt": null,
     "createdAt": "2026-10-31T20:57:25Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68579,
-    "title": "[Workflow] Fix linkStyle indexes in MermaidDumper when arcs are merged",
-    "url": "https://github.com/symfony/symfony/pull/68579",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:45:19Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68578,
-    "title": "[Workflow] Fix GuardListener without a role hierarchy",
-    "url": "https://github.com/symfony/symfony/pull/68578",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:45:12Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68577,
-    "title": "[Workflow] Pass the context to getMarking() in TraceableWorkflow",
-    "url": "https://github.com/symfony/symfony/pull/68577",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:45:05Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68576,
-    "title": "[Lock] Fix CombinedStore refusing a TTL of one second",
-    "url": "https://github.com/symfony/symfony/pull/68576",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:44:52Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68575,
-    "title": "[Lock] Keep the fractional part of the TTL in DoctrineDbalStore",
-    "url": "https://github.com/symfony/symfony/pull/68575",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:44:46Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68574,
-    "title": "[Scheduler] Accept extra whitespace in hashed cron expressions",
-    "url": "https://github.com/symfony/symfony/pull/68574",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:43:29Z"
-  },
-  {
-    "repo": "symfony/symfony",
-    "number": 68573,
-    "title": "[Scheduler] Fix multi-unit frequencies drifting across DST changes",
-    "url": "https://github.com/symfony/symfony/pull/68573",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:43:22Z"
   },
   {
     "repo": "symfony/ai",
