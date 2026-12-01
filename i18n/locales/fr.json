@@ -177,7 +177,7 @@
         {
           "name": "nervure",
           "icon": "",
-          "description": "Bibliothèque de graphiques SVG animés en TypeScript, sans dépendance, pour React, Next.js, Vue, Svelte, Angular ou une simple page HTML. Licence MIT.",
+          "description": "Bibliothèque de graphiques, cartes et diagrammes SVG animés en TypeScript, sans dépendance, pour React, Next.js, Vue, Svelte, Angular ou une simple page HTML. Licence MIT.",
           "url": "https://github.com/BenMacha/nervure"
         },
         {
@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, graphiques SVG open source",
-      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 12 types, données en temps réel, licence MIT."
+      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 74 types, cartes, données en temps réel, licence MIT."
     }
   },
   "breadcrumb": {
@@ -642,7 +642,7 @@
       "title": "Données en temps réel",
       "text": "Un graphique peut appeler une API à intervalle régulier, ou écouter un flux du serveur ou un WebSocket. Les chiffres ci-dessous sont inventés dans votre navigateur, chaque seconde."
     },
-    "demosTitle": "Quelques-uns des 12 types de graphiques",
+    "demosTitle": "Quelques-uns des 74 types de graphiques",
     "demos": {
       "price": "Cours de bourse",
       "cpu": "Processeur et mémoire (%)",
@@ -654,7 +654,13 @@
       "treemap": "Proportions",
       "waterfall": "Cascade",
       "heatmap": "Carte de chaleur",
-      "timeline": "Calendrier"
+      "timeline": "Calendrier",
+      "candles": "Bougies",
+      "sankey": "Flux",
+      "chord": "Échanges",
+      "bars3d": "Barres en relief",
+      "calendarHeat": "Calendrier de chaleur",
+      "pipe": "Tuyaux"
     },
     "use": {
       "title": "L'utiliser",
@@ -662,12 +668,13 @@
     },
     "featuresTitle": "Ce qu'elle apporte",
     "features": [
-      "12 types de graphiques dans un fichier d'environ 16 ko compressé",
+      "74 types de graphiques ; un seul pèse de 6 à 12 ko compressés, tous ensemble 49 ko",
       "Palette, couleurs par nom, thèmes clair et sombre, modifiables à tout moment",
       "Titres, libellés, lignes de repère et annotations",
       "Export en SVG et en PNG",
       "Clavier, lecteurs d'écran et préférence de mouvement réduit respectés",
-      "Documentation régénérée à chaque mise à jour du code"
+      "Documentation régénérée à chaque mise à jour du code",
+      "Cartes de 239 pays, tableaux de bord, éditeur en ligne, serveur MCP pour les assistants IA"
     ]
   }
 }

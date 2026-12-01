@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "motion": "^12.43.0",
-    "nervure": "https://github.com/BenMacha/nervure/releases/download/v0.3.0/nervure-0.3.0.tgz",
+    "nervure": "^0.6.0",
     "nuxt": "^3.15.0",
     "vue": "^3.5.0",
     "vue-router": "^4.5.0"

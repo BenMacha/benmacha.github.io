@@ -4,7 +4,7 @@
 
     <p class="links">
       <a href="https://nervure.benmacha.tn" target="_blank" rel="noopener" class="btn">{{ $t('nervure.docs') }} ↗</a>
-      <a href="https://nervure.benmacha.tn/playground" target="_blank" rel="noopener" class="btn btn--ghost">{{ $t('nervure.playground') }} ↗</a>
+      <a href="https://nervure.benmacha.tn/editor" target="_blank" rel="noopener" class="btn btn--ghost">{{ $t('nervure.playground') }} ↗</a>
       <a href="https://github.com/BenMacha/nervure" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
     </p>
 
@@ -63,7 +63,7 @@ const nextCpu = () => {
 }
 
 const code = `<!-- HTML, no build tool -->
-<script src="https://nervure.benmacha.tn/nervure.min.js"><\/script>
+<script src="https://cdn.jsdelivr.net/npm/nervure"><\/script>
 <nervure-chart style="height: 300px" spec='{"type":"gauge","value":64,"unit":" %"}'></nervure-chart>
 
 // React, Next.js

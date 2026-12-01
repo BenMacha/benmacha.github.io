@@ -177,7 +177,7 @@
         {
           "name": "nervure",
           "icon": "",
-          "description": "Animated SVG chart library in TypeScript, without dependency, for React, Next.js, Vue, Svelte, Angular or a plain HTML page. MIT license.",
+          "description": "Animated SVG charts, maps and diagrams in TypeScript, without dependency, for React, Next.js, Vue, Svelte, Angular or a plain HTML page. MIT license.",
           "url": "https://github.com/BenMacha/nervure"
         },
         {
@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, open source SVG charts",
-      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 12 chart types, live data, no dependency, MIT license."
+      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 74 chart types, maps, live data, no dependency, MIT license."
     }
   },
   "breadcrumb": {
@@ -642,7 +642,7 @@
       "title": "Live data",
       "text": "A chart can call an API at a regular interval, or listen to a server stream or a WebSocket. The figures below are made up in your browser, every second."
     },
-    "demosTitle": "Some of the 12 chart types",
+    "demosTitle": "Some of the 74 chart types",
     "demos": {
       "price": "Market price",
       "cpu": "Processor and memory (%)",
@@ -654,7 +654,13 @@
       "treemap": "Treemap",
       "waterfall": "Waterfall",
       "heatmap": "Heatmap",
-      "timeline": "Timeline"
+      "timeline": "Timeline",
+      "candles": "Candlesticks",
+      "sankey": "Flows",
+      "chord": "Exchanges",
+      "bars3d": "3D bars",
+      "calendarHeat": "Calendar heatmap",
+      "pipe": "Pipes"
     },
     "use": {
       "title": "Use it",
@@ -662,12 +668,13 @@
     },
     "featuresTitle": "What it brings",
     "features": [
-      "12 chart types in one file of about 16 kB compressed",
+      "74 chart types; one alone is 6 to 12 kB compressed, all of them 49 kB",
       "Palette, colours by name, light and dark themes, changed at any time",
       "Titles, labels, reference lines and notes",
       "SVG and PNG export",
       "Keyboard, screen readers and reduced motion",
-      "Documentation rebuilt at each code update"
+      "Documentation rebuilt at each code update",
+      "Maps of 239 countries, dashboards, an online editor, an MCP server for AI assistants"
     ]
   }
 }
