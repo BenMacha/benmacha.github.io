@@ -508,15 +508,16 @@
     "shelf": {
       "title": "Package shelf",
       "hint": "Hover a crate",
-      "heading": "Packages on Packagist",
-      "caption": "One crate per Symfony bundle published on Packagist. The stack of plates in each crate is in proportion to its installs, and the counter under it gives the Packagist total.",
-      "label": "An isometric workshop shelf holding {count} crates, one per Packagist package, each with a stack of plates and a counter of installs: {list}."
+      "heading": "Packages on Packagist and npm",
+      "caption": "One crate per published package: the Symfony bundles on Packagist and the nervure library on npm. The stack of plates in each crate is in proportion to its downloads, and the counter under it gives the registry total.",
+      "label": "An isometric workshop shelf holding {count} crates, one per package published on Packagist or npm, each with a stack of plates and a counter of downloads: {list}."
     },
     "pkg": {
       "diagramBundle": "Interactive Doctrine entity diagram for Symfony: a JSON API and a React studio usable from Twig, plain JS, React and Vue.",
       "mousetracker": "Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay.",
       "auditBundle": "Audits Doctrine entity changes with rollback, a web interface and a REST API.",
-      "templatebundle": "Generates CRUD interfaces for Symfony applications."
+      "templatebundle": "Generates CRUD interfaces for Symfony applications.",
+      "nervure": "Animated SVG charts in TypeScript with no dependency: about a hundred types, world maps, dashboards, SVG / PNG / CSV export, for React, Vue, Svelte, Symfony and Laravel."
     },
     "orgs": {
       "title": "Organizations",
@@ -528,7 +529,7 @@
       "pignelle": "Pignelle: tools for real-estate agencies: estimation, property management, notifications and electronic signature.",
       "benmacha": "My personal GitHub: Symfony bundles, PHP SDKs and experiments."
     },
-    "updated": "Updated {date} from GitHub and Packagist",
+    "updated": "Updated {date} from GitHub, Packagist and npm",
     "seo": {
       "title": "Open source contributions: Symfony, API Platform, Caddy",
       "description": "Ben Macha Ali's open source work: pull requests merged into Symfony, fixes proposed to API Platform, Caddy and Ting, Symfony bundles on Packagist and the Pepprio and Pignelle organizations."

@@ -1,5 +1,5 @@
 /**
- * Open source contributions: pull requests to other projects, Packagist packages and organizations.
+ * Open source contributions: pull requests to other projects, Packagist and npm packages and organizations.
  * The block between the <generated> markers is rewritten by `node scripts/update-opensource.mjs`.
  */
 
@@ -28,8 +28,9 @@ export interface Package {
   description: string
   url: string
   repository: string | null
-  /** Total installs reported by Packagist */
+  /** Total installs reported by Packagist, or downloads reported by npm */
   downloads: number
+  registry: 'packagist' | 'npm'
 }
 
 /** Logo drawn for a project: a Simple Icons path (CC0) or a neutral mark. */
@@ -122,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-11-30'
+export const updatedAt = '2026-12-01'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -428,7 +429,7 @@ export const pullRequests: PullRequest[] = [
     "title": "[Scheduler] Fix some code examples",
     "url": "https://github.com/symfony/symfony-docs/pull/23531",
     "state": "open",
-    "approved": false,
+    "approved": true,
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T08:44:20Z"
@@ -443,6 +444,39 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T08:44:13Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8903,
+    "title": "fix(laravel): alias the joins of nested OrderFilter properties",
+    "url": "https://github.com/api-platform/core/pull/8903",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-01T10:36:27Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:26Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8902,
+    "title": "fix(laravel): ignore non-string values in DateFilter",
+    "url": "https://github.com/api-platform/core/pull/8902",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-01T10:36:03Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:20Z"
+  },
+  {
+    "repo": "api-platform/core",
+    "number": 8904,
+    "title": "fix(laravel): ignore a non-string JSON:API include parameter",
+    "url": "https://github.com/api-platform/core/pull/8904",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-01T10:15:33Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:57:33Z"
   },
   {
     "repo": "api-platform/core",
@@ -542,39 +576,6 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-11-03T15:04:59Z",
     "closedAt": null,
     "createdAt": "2026-11-01T09:05:47Z"
-  },
-  {
-    "repo": "api-platform/core",
-    "number": 8904,
-    "title": "fix(laravel): ignore a non-string JSON:API include parameter",
-    "url": "https://github.com/api-platform/core/pull/8904",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:57:33Z"
-  },
-  {
-    "repo": "api-platform/core",
-    "number": 8903,
-    "title": "fix(laravel): alias the joins of nested OrderFilter properties",
-    "url": "https://github.com/api-platform/core/pull/8903",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:57:26Z"
-  },
-  {
-    "repo": "api-platform/core",
-    "number": 8902,
-    "title": "fix(laravel): ignore non-string values in DateFilter",
-    "url": "https://github.com/api-platform/core/pull/8902",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:57:20Z"
   },
   {
     "repo": "api-platform/core",
@@ -767,32 +768,44 @@ export const pullRequests: PullRequest[] = [
 
 export const packages: Package[] = [
   {
+    "name": "nervure",
+    "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 74 chart types, live data, SVG, PNG and CSV export, no dependency.",
+    "url": "https://www.npmjs.com/package/nervure",
+    "repository": "https://github.com/BenMacha/nervure",
+    "downloads": 0,
+    "registry": "npm"
+  },
+  {
     "name": "benmacha/diagram-bundle",
     "description": "Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue.",
     "url": "https://packagist.org/packages/benmacha/diagram-bundle",
     "repository": "https://github.com/BenMacha/diagram-bundle",
-    "downloads": 64
+    "downloads": 64,
+    "registry": "packagist"
   },
   {
     "name": "benmacha/mousetracker",
     "description": "Self-hosted mouse, click and scroll tracker for Symfony: heatmaps, scroll maps and session replay. React dashboard usable from Twig, plain JS, React and Vue.",
     "url": "https://packagist.org/packages/benmacha/mousetracker",
     "repository": "https://github.com/BenMacha/mouseTracker",
-    "downloads": 59
+    "downloads": 59,
+    "registry": "packagist"
   },
   {
     "name": "benmacha/audit-bundle",
     "description": "A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API",
     "url": "https://packagist.org/packages/benmacha/audit-bundle",
     "repository": "https://github.com/BenMacha/audit-bundle",
-    "downloads": 7
+    "downloads": 7,
+    "registry": "packagist"
   },
   {
     "name": "benmacha/templatebundle",
     "description": "Symfony Template Bundle",
     "url": "https://packagist.org/packages/benmacha/templatebundle",
     "repository": "https://github.com/BenMacha/Templatebundle",
-    "downloads": 147
+    "downloads": 147,
+    "registry": "packagist"
   }
 ]
 // </generated>

@@ -508,15 +508,16 @@
     "shelf": {
       "title": "Étagère des paquets",
       "hint": "Survolez une caisse",
-      "heading": "Paquets sur Packagist",
-      "caption": "Une caisse par bundle Symfony publié sur Packagist. La pile de plaques de chaque caisse est proportionnelle à ses installations, et le compteur dessous donne le total Packagist.",
-      "label": "Une étagère d'atelier isométrique avec {count} caisses, une par paquet Packagist, chacune avec une pile de plaques et un compteur d'installations : {list}."
+      "heading": "Paquets sur Packagist et npm",
+      "caption": "Une caisse par paquet publié : les bundles Symfony sur Packagist et la bibliothèque nervure sur npm. La pile de plaques de chaque caisse est proportionnelle à ses téléchargements, et le compteur dessous donne le total du registre.",
+      "label": "Une étagère d'atelier isométrique avec {count} caisses, une par paquet publié sur Packagist ou npm, chacune avec une pile de plaques et un compteur de téléchargements : {list}."
     },
     "pkg": {
       "diagramBundle": "Diagramme interactif des entités Doctrine pour Symfony : une API JSON et un studio React utilisables depuis Twig, JS, React et Vue.",
       "mousetracker": "Suivi de la souris, des clics et du défilement auto-hébergé pour Symfony : cartes de chaleur, cartes de défilement et relecture de sessions.",
       "auditBundle": "Audit des modifications des entités Doctrine avec retour arrière, interface web et API REST.",
-      "templatebundle": "Génération d'interfaces CRUD pour les applications Symfony."
+      "templatebundle": "Génération d'interfaces CRUD pour les applications Symfony.",
+      "nervure": "Graphiques SVG animés en TypeScript, sans dépendance : une centaine de types, cartes du monde, tableaux de bord, export SVG / PNG / CSV, pour React, Vue, Svelte, Symfony et Laravel."
     },
     "orgs": {
       "title": "Organisations",
@@ -528,7 +529,7 @@
       "pignelle": "Pignelle : outils pour les agences immobilières : estimation, gestion des biens, notifications et signature électronique.",
       "benmacha": "Mon GitHub personnel : bundles Symfony, SDK PHP et expériences."
     },
-    "updated": "Mis à jour le {date} depuis GitHub et Packagist",
+    "updated": "Mis à jour le {date} depuis GitHub, Packagist et npm",
     "seo": {
       "title": "Contributions open source : Symfony, API Platform, Caddy",
       "description": "Le travail open source de Ben Macha Ali : pull requests fusionnées dans Symfony, correctifs proposés à API Platform, Caddy et Ting, bundles Symfony sur Packagist et les organisations Pepprio et Pignelle."
