@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, graphiques SVG open source",
-      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 74 types, cartes, données en temps réel, licence MIT."
+      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 87 types, cartes, données en temps réel, licence MIT."
     }
   },
   "breadcrumb": {
@@ -508,15 +508,16 @@
     "shelf": {
       "title": "Étagère des paquets",
       "hint": "Survolez une caisse",
-      "heading": "Paquets sur Packagist",
-      "caption": "Une caisse par bundle Symfony publié sur Packagist. La pile de plaques de chaque caisse est proportionnelle à ses installations, et le compteur dessous donne le total Packagist.",
-      "label": "Une étagère d'atelier isométrique avec {count} caisses, une par paquet Packagist, chacune avec une pile de plaques et un compteur d'installations : {list}."
+      "heading": "Paquets sur Packagist et npm",
+      "caption": "Une caisse par paquet publié : les bundles Symfony sur Packagist et la bibliothèque nervure sur npm. La pile de plaques de chaque caisse est proportionnelle à ses téléchargements, et le compteur dessous donne le total du registre.",
+      "label": "Une étagère d'atelier isométrique avec {count} caisses, une par paquet publié sur Packagist ou npm, chacune avec une pile de plaques et un compteur de téléchargements : {list}."
     },
     "pkg": {
       "diagramBundle": "Diagramme interactif des entités Doctrine pour Symfony : une API JSON et un studio React utilisables depuis Twig, JS, React et Vue.",
       "mousetracker": "Suivi de la souris, des clics et du défilement auto-hébergé pour Symfony : cartes de chaleur, cartes de défilement et relecture de sessions.",
       "auditBundle": "Audit des modifications des entités Doctrine avec retour arrière, interface web et API REST.",
-      "templatebundle": "Génération d'interfaces CRUD pour les applications Symfony."
+      "templatebundle": "Génération d'interfaces CRUD pour les applications Symfony.",
+      "nervure": "Graphiques SVG animés en TypeScript, sans dépendance : une centaine de types, cartes du monde, tableaux de bord, export SVG / PNG / CSV, pour React, Vue, Svelte, Symfony et Laravel."
     },
     "orgs": {
       "title": "Organisations",
@@ -528,7 +529,7 @@
       "pignelle": "Pignelle : outils pour les agences immobilières : estimation, gestion des biens, notifications et signature électronique.",
       "benmacha": "Mon GitHub personnel : bundles Symfony, SDK PHP et expériences."
     },
-    "updated": "Mis à jour le {date} depuis GitHub et Packagist",
+    "updated": "Mis à jour le {date} depuis GitHub, Packagist et npm",
     "seo": {
       "title": "Contributions open source : Symfony, API Platform, Caddy",
       "description": "Le travail open source de Ben Macha Ali : pull requests fusionnées dans Symfony, correctifs proposés à API Platform, Caddy et Ting, bundles Symfony sur Packagist et les organisations Pepprio et Pignelle."
@@ -642,7 +643,7 @@
       "title": "Données en temps réel",
       "text": "Un graphique peut appeler une API à intervalle régulier, ou écouter un flux du serveur ou un WebSocket. Les chiffres ci-dessous sont inventés dans votre navigateur, chaque seconde."
     },
-    "demosTitle": "Quelques-uns des 74 types de graphiques",
+    "demosTitle": "Quelques-uns des 87 types de graphiques",
     "demos": {
       "price": "Cours de bourse",
       "cpu": "Processeur et mémoire (%)",
@@ -660,7 +661,10 @@
       "chord": "Échanges",
       "bars3d": "Barres en relief",
       "calendarHeat": "Calendrier de chaleur",
-      "pipe": "Tuyaux"
+      "pipe": "Tuyaux",
+      "pitch": "Terrain et compositions",
+      "heart": "Organe : le cœur",
+      "ranking": "Classement"
     },
     "use": {
       "title": "L'utiliser",
@@ -668,7 +672,7 @@
     },
     "featuresTitle": "Ce qu'elle apporte",
     "features": [
-      "74 types de graphiques ; un seul pèse de 6 à 12 ko compressés, tous ensemble 49 ko",
+      "87 types de graphiques ; un seul pèse de 8 à 13 ko compressés, tous ensemble 62 ko",
       "Palette, couleurs par nom, thèmes clair et sombre, modifiables à tout moment",
       "Titres, libellés, lignes de repère et annotations",
       "Export en SVG et en PNG",

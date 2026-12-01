@@ -34,7 +34,7 @@
         <p class="package__desc">{{ description(pkg) }}</p>
         <p class="package__downloads">{{ format(pkg.downloads) }} <span>{{ $t('openSource.downloads') }}</span></p>
         <div class="package__links">
-          <a :href="pkg.url" target="_blank" rel="noopener" @focus="focus = `pkg${i}`" @blur="focus = null">Packagist ↗</a>
+          <a :href="pkg.url" target="_blank" rel="noopener" @focus="focus = `pkg${i}`" @blur="focus = null">{{ pkg.registry === 'npm' ? 'npm' : 'Packagist' }} ↗</a>
           <a v-if="pkg.repository" :href="pkg.repository" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </li>

@@ -1,6 +1,6 @@
-// The package shelf: one crate per Packagist package on a workshop shelf. Each crate holds a
+// The package shelf: one crate per published package (Packagist or npm) on a workshop shelf. Each crate holds a
 // stack of plates in proportion to the package's installs (the biggest gets 8 plates),
-// and a mechanical counter on the shelf edge under it gives the true Packagist total.
+// and a mechanical counter on the shelf edge under it gives the registry total.
 //
 // packageShelf({ packages: [{ name, downloads }] }) → { svg, width, height }
 

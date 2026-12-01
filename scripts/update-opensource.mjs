@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Refreshes data/opensource.ts from GitHub and Packagist.
+// Refreshes data/opensource.ts from GitHub, Packagist and npm.
 //
 // Usage: node scripts/update-opensource.mjs
 //        GITHUB_TOKEN=$(gh auth token) node scripts/update-opensource.mjs   (higher rate limit)
@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url'
 const AUTHOR = 'BenMacha'
 const REPOS = ['symfony/symfony', 'symfony/ai', 'symfony/symfony-docs', 'api-platform/core', 'api-platform/api-platform', 'caddyserver/caddy', 'ccmbenchmark/ting']
 const PACKAGES = ['benmacha/diagram-bundle', 'benmacha/mousetracker', 'benmacha/audit-bundle', 'benmacha/templatebundle']
+const NPM_PACKAGES = ['nervure']
 const FILE = fileURLToPath(new URL('../data/opensource.ts', import.meta.url))
 const START = '// <generated> — written by scripts/update-opensource.mjs, do not edit by hand'
 const END = '// </generated>'
@@ -69,6 +70,25 @@ async function packageInfo(name) {
     url: `https://packagist.org/packages/${name}`,
     repository: p.repository ?? null,
     downloads: Number(p.downloads?.total ?? 0),
+    registry: 'packagist',
+  }
+}
+
+// npm keeps 18 months of daily counts: the total since the first publication fits in one range
+async function npmInfo(name) {
+  const meta = await getJson(`https://registry.npmjs.org/${name}`, { headers: { 'User-Agent': 'benmacha-portfolio' } })
+  const from = String(meta.time?.created ?? '2026-01-01').slice(0, 10)
+  const to = new Date().toISOString().slice(0, 10)
+  // the counts of a package appear a day after its first publication: until then, none
+  const range = await getJson(`https://api.npmjs.org/downloads/range/${from}:${to}/${name}`, { headers: { 'User-Agent': 'benmacha-portfolio' } }).catch(() => ({ downloads: [] }))
+  const repository = String(meta.repository?.url ?? '').replace(/^git\+/, '').replace(/\.git$/, '') || null
+  return {
+    name,
+    description: String(meta.description ?? '').trim(),
+    url: `https://www.npmjs.com/package/${name}`,
+    repository,
+    downloads: (range.downloads ?? []).reduce((sum, day) => sum + Number(day.downloads ?? 0), 0),
+    registry: 'npm',
   }
 }
 
@@ -84,6 +104,11 @@ for (const name of PACKAGES) {
   const info = await packageInfo(name)
   console.log(`${name}: ${info.downloads} downloads`)
   packages.push(info)
+}
+for (const name of NPM_PACKAGES) {
+  const info = await npmInfo(name)
+  console.log(`${name} (npm): ${info.downloads} downloads`)
+  packages.unshift(info)
 }
 
 const json = value => JSON.stringify(value, null, 2)
