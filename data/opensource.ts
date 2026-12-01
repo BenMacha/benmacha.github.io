@@ -769,7 +769,7 @@ export const pullRequests: PullRequest[] = [
 export const packages: Package[] = [
   {
     "name": "nervure",
-    "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 74 chart types, live data, SVG, PNG and CSV export, no dependency.",
+    "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 89 chart types, live data, SVG, PNG and CSV export, no dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/BenMacha/nervure",
     "downloads": 0,
