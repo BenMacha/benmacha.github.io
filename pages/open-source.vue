@@ -73,8 +73,17 @@
       <OpenSourceShelf data-build />
     </section>
 
+    <section class="os__section" aria-labelledby="os-nervure" data-build-stage>
+      <h2 id="os-nervure" class="os__heading" data-build><span class="mono">4.3</span> {{ $t('nervure.heading') }}</h2>
+      <p>{{ $t('nervure.lead') }}</p>
+      <div class="grid" style="--min: 300px">
+        <NervureDemo v-for="demo in nervureDemos.slice(0, 3)" :key="demo.key" :title="$t(`nervure.demos.${demo.key}`)" :spec="demo.spec" />
+      </div>
+      <p><NuxtLink :to="localePath('/nervure')" class="btn btn--ghost">{{ $t('nervure.more') }} <span class="dir-arrow" aria-hidden="true">→</span></NuxtLink></p>
+    </section>
+
     <section class="os__section" aria-labelledby="os-orgs" data-build-stage>
-      <h2 id="os-orgs" class="os__heading" data-build><span class="mono">4.3</span> {{ $t('openSource.orgs.heading') }}</h2>
+      <h2 id="os-orgs" class="os__heading" data-build><span class="mono">4.4</span> {{ $t('openSource.orgs.heading') }}</h2>
       <OpenSourceStreet data-build />
     </section>
 
@@ -85,9 +94,12 @@
 </template>
 
 <script setup lang="ts">
+import NervureDemo from '~/components/open-source/NervureDemo.vue'
+import { nervureDemos } from '~/data/nervure'
 import { contributionsByProject, credits, hasContributions, securityNotes, updatedAt, type ProjectContributions } from '~/data/opensource'
 
 const { t, locale } = useI18n()
+const localePath = useLocalePath()
 
 const projects = contributionsByProject.filter(hasContributions)
 

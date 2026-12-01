@@ -4,7 +4,7 @@ const SITE_URL = 'https://benmacha.tn'
 const DEFAULT_LOCALE = 'fr'
 const LOCALES = ['fr', 'en', 'ar'] as const
 
-const pagePaths = ['/', '/experience', '/skills', '/projects', '/open-source', '/education', '/blog']
+const pagePaths = ['/', '/experience', '/skills', '/projects', '/open-source', '/nervure', '/education', '/blog']
 const articlePaths = blogArticles.map(article => `/blog/${article.slug}`)
 
 /** '/blog' in 'en' → '/en/blog'; the default locale has no prefix. */
