@@ -175,6 +175,12 @@
           "url": "https://www.orpi.com"
         },
         {
+          "name": "nervure",
+          "icon": "",
+          "description": "Bibliothèque de graphiques, cartes et diagrammes SVG animés en TypeScript, sans dépendance, pour React, Next.js, Vue, Svelte, Angular ou une simple page HTML. Licence MIT.",
+          "url": "https://github.com/BenMacha/nervure"
+        },
+        {
           "name": "UberEat PHP SDK",
           "icon": "🍽️",
           "description": "SDK PHP pour l'intégration de l'API UberEat",
@@ -372,6 +378,10 @@
     "blog": {
       "title": "Blog technique : PHP, Symfony, DevOps",
       "description": "Articles techniques de Ben Macha Ali sur PHP, Symfony, Docker, Linux, DevOps et l'IA : retours d'expérience et bonnes pratiques, en 3 langues."
+    },
+    "nervure": {
+      "title": "nervure, graphiques SVG open source",
+      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 74 types, cartes, données en temps réel, licence MIT."
     }
   },
   "breadcrumb": {
@@ -619,5 +629,52 @@
       "key": "Son et vibrations (touche M)"
     },
     "speed": "Vitesse de construction"
+  },
+  "nervure": {
+    "eyebrow": "Open source",
+    "title": "nervure",
+    "lead": "Des graphiques SVG animés, sans dépendance, dans tous les frameworks. La bibliothèque est gratuite, sous licence MIT. Tous les graphiques de cette page sont dessinés avec elle.",
+    "docs": "Documentation",
+    "playground": "Essayer en ligne",
+    "more": "Voir les démonstrations",
+    "heading": "nervure, mes graphiques SVG",
+    "live": {
+      "title": "Données en temps réel",
+      "text": "Un graphique peut appeler une API à intervalle régulier, ou écouter un flux du serveur ou un WebSocket. Les chiffres ci-dessous sont inventés dans votre navigateur, chaque seconde."
+    },
+    "demosTitle": "Quelques-uns des 74 types de graphiques",
+    "demos": {
+      "price": "Cours de bourse",
+      "cpu": "Processeur et mémoire (%)",
+      "lines": "Courbes et objectif",
+      "bars": "Barres",
+      "pie": "Anneau",
+      "radar": "Radar",
+      "gauge": "Jauge",
+      "treemap": "Proportions",
+      "waterfall": "Cascade",
+      "heatmap": "Carte de chaleur",
+      "timeline": "Calendrier",
+      "candles": "Bougies",
+      "sankey": "Flux",
+      "chord": "Échanges",
+      "bars3d": "Barres en relief",
+      "calendarHeat": "Calendrier de chaleur",
+      "pipe": "Tuyaux"
+    },
+    "use": {
+      "title": "L'utiliser",
+      "text": "Une ligne de script suffit dans une page HTML. La documentation détaille chaque framework."
+    },
+    "featuresTitle": "Ce qu'elle apporte",
+    "features": [
+      "74 types de graphiques ; un seul pèse de 6 à 12 ko compressés, tous ensemble 49 ko",
+      "Palette, couleurs par nom, thèmes clair et sombre, modifiables à tout moment",
+      "Titres, libellés, lignes de repère et annotations",
+      "Export en SVG et en PNG",
+      "Clavier, lecteurs d'écran et préférence de mouvement réduit respectés",
+      "Documentation régénérée à chaque mise à jour du code",
+      "Cartes de 239 pays, tableaux de bord, éditeur en ligne, serveur MCP pour les assistants IA"
+    ]
   }
 }

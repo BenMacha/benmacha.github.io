@@ -175,6 +175,12 @@
           "url": "https://www.orpi.com"
         },
         {
+          "name": "nervure",
+          "icon": "",
+          "description": "Animated SVG charts, maps and diagrams in TypeScript, without dependency, for React, Next.js, Vue, Svelte, Angular or a plain HTML page. MIT license.",
+          "url": "https://github.com/BenMacha/nervure"
+        },
+        {
           "name": "UberEat PHP SDK",
           "icon": "🍽️",
           "description": "PHP SDK for UberEat API integration",
@@ -372,6 +378,10 @@
     "blog": {
       "title": "Tech blog: PHP, Symfony, DevOps",
       "description": "Technical articles by Ben Macha Ali on PHP, Symfony, Docker, Linux, DevOps and AI: lessons learned and best practices, in 3 languages."
+    },
+    "nervure": {
+      "title": "nervure, open source SVG charts",
+      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 74 chart types, maps, live data, no dependency, MIT license."
     }
   },
   "breadcrumb": {
@@ -619,5 +629,52 @@
       "key": "Sound and vibration (M key)"
     },
     "speed": "Build speed"
+  },
+  "nervure": {
+    "eyebrow": "Open source",
+    "title": "nervure",
+    "lead": "Animated SVG charts, without dependency, in every framework. The library is free, under the MIT license. Every chart on this page is drawn with it.",
+    "docs": "Documentation",
+    "playground": "Try it online",
+    "more": "See the demos",
+    "heading": "nervure, my SVG charts",
+    "live": {
+      "title": "Live data",
+      "text": "A chart can call an API at a regular interval, or listen to a server stream or a WebSocket. The figures below are made up in your browser, every second."
+    },
+    "demosTitle": "Some of the 74 chart types",
+    "demos": {
+      "price": "Market price",
+      "cpu": "Processor and memory (%)",
+      "lines": "Lines and target",
+      "bars": "Bars",
+      "pie": "Donut",
+      "radar": "Radar",
+      "gauge": "Gauge",
+      "treemap": "Treemap",
+      "waterfall": "Waterfall",
+      "heatmap": "Heatmap",
+      "timeline": "Timeline",
+      "candles": "Candlesticks",
+      "sankey": "Flows",
+      "chord": "Exchanges",
+      "bars3d": "3D bars",
+      "calendarHeat": "Calendar heatmap",
+      "pipe": "Pipes"
+    },
+    "use": {
+      "title": "Use it",
+      "text": "One script tag is enough in an HTML page. The documentation covers each framework."
+    },
+    "featuresTitle": "What it brings",
+    "features": [
+      "74 chart types; one alone is 6 to 12 kB compressed, all of them 49 kB",
+      "Palette, colours by name, light and dark themes, changed at any time",
+      "Titles, labels, reference lines and notes",
+      "SVG and PNG export",
+      "Keyboard, screen readers and reduced motion",
+      "Documentation rebuilt at each code update",
+      "Maps of 239 countries, dashboards, an online editor, an MCP server for AI assistants"
+    ]
   }
 }
