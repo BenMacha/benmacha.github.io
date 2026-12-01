@@ -21,4 +21,7 @@ export const nervureDemos: { key: string, spec: ChartSpec }[] = [
   { key: 'bars3d', spec: sample('bars3d', 2) },
   { key: 'calendarHeat', spec: sample('calendar', 2) },
   { key: 'pipe', spec: sample('pipeline', 5) },
+  { key: 'pitch', spec: sample('pitch', 3) },
+  { key: 'heart', spec: sample('organ', 2) },
+  { key: 'ranking', spec: sample('ranking', 4) },
 ]

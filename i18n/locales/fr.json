@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, graphiques SVG open source",
-      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 74 types, cartes, données en temps réel, licence MIT."
+      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 87 types, cartes, données en temps réel, licence MIT."
     }
   },
   "breadcrumb": {
@@ -643,7 +643,7 @@
       "title": "Données en temps réel",
       "text": "Un graphique peut appeler une API à intervalle régulier, ou écouter un flux du serveur ou un WebSocket. Les chiffres ci-dessous sont inventés dans votre navigateur, chaque seconde."
     },
-    "demosTitle": "Quelques-uns des 74 types de graphiques",
+    "demosTitle": "Quelques-uns des 87 types de graphiques",
     "demos": {
       "price": "Cours de bourse",
       "cpu": "Processeur et mémoire (%)",
@@ -661,7 +661,10 @@
       "chord": "Échanges",
       "bars3d": "Barres en relief",
       "calendarHeat": "Calendrier de chaleur",
-      "pipe": "Tuyaux"
+      "pipe": "Tuyaux",
+      "pitch": "Terrain et compositions",
+      "heart": "Organe : le cœur",
+      "ranking": "Classement"
     },
     "use": {
       "title": "L'utiliser",
@@ -669,7 +672,7 @@
     },
     "featuresTitle": "Ce qu'elle apporte",
     "features": [
-      "74 types de graphiques ; un seul pèse de 6 à 12 ko compressés, tous ensemble 49 ko",
+      "87 types de graphiques ; un seul pèse de 8 à 13 ko compressés, tous ensemble 62 ko",
       "Palette, couleurs par nom, thèmes clair et sombre, modifiables à tout moment",
       "Titres, libellés, lignes de repère et annotations",
       "Export en SVG et en PNG",

@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, open source SVG charts",
-      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 74 chart types, maps, live data, no dependency, MIT license."
+      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 87 chart types, maps, live data, no dependency, MIT license."
     }
   },
   "breadcrumb": {
@@ -643,7 +643,7 @@
       "title": "Live data",
       "text": "A chart can call an API at a regular interval, or listen to a server stream or a WebSocket. The figures below are made up in your browser, every second."
     },
-    "demosTitle": "Some of the 74 chart types",
+    "demosTitle": "Some of the 87 chart types",
     "demos": {
       "price": "Market price",
       "cpu": "Processor and memory (%)",
@@ -661,7 +661,10 @@
       "chord": "Exchanges",
       "bars3d": "3D bars",
       "calendarHeat": "Calendar heatmap",
-      "pipe": "Pipes"
+      "pipe": "Pipes",
+      "pitch": "Pitch and line-ups",
+      "heart": "Organ: the heart",
+      "ranking": "Ranking"
     },
     "use": {
       "title": "Use it",
@@ -669,7 +672,7 @@
     },
     "featuresTitle": "What it brings",
     "features": [
-      "74 chart types; one alone is 6 to 12 kB compressed, all of them 49 kB",
+      "87 chart types; one weighs 8 to 13 kB compressed, all of them 62 kB",
       "Palette, colours by name, light and dark themes, changed at any time",
       "Titles, labels, reference lines and notes",
       "SVG and PNG export",
