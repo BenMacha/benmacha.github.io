@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, open source SVG charts",
-      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 87 chart types, maps, live data, no dependency, MIT license."
+      "description": "nervure: open source animated SVG charts for React, Next.js, Vue, Svelte, Angular and HTML. 214 charts, maps, live data, no dependency, MIT license."
     }
   },
   "breadcrumb": {
@@ -643,7 +643,7 @@
       "title": "Live data",
       "text": "A chart can call an API at a regular interval, or listen to a server stream or a WebSocket. The figures below are made up in your browser, every second."
     },
-    "demosTitle": "Some of the 87 chart types",
+    "demosTitle": "Some of the 214 charts",
     "demos": {
       "price": "Market price",
       "cpu": "Processor and memory (%)",
@@ -664,7 +664,10 @@
       "pipe": "Pipes",
       "pitch": "Pitch and line-ups",
       "heart": "Organ: the heart",
-      "ranking": "Ranking"
+      "ranking": "Ranking",
+      "gantt": "Gantt and dependencies",
+      "glucose": "Glucose over a day",
+      "metro": "Transit map"
     },
     "use": {
       "title": "Use it",
@@ -672,13 +675,14 @@
     },
     "featuresTitle": "What it brings",
     "features": [
-      "87 chart types; one weighs 8 to 13 kB compressed, all of them 62 kB",
+      "214 charts and maps; one weighs 11 to 13 kB compressed, loaded only when it is drawn",
       "Palette, colours by name, light and dark themes, changed at any time",
       "Titles, labels, reference lines and notes",
-      "SVG and PNG export",
+      "SVG, PNG, CSV, Markdown and Figma export; SVG rendering on the server, without a browser",
       "Keyboard, screen readers and reduced motion",
       "Documentation rebuilt at each code update",
-      "Maps of 239 countries, dashboards, an online editor, an MCP server for AI assistants"
+      "Maps of 239 countries, dashboards, an online editor, an MCP server for AI assistants",
+      "Linked cursors, time axis, keyboard reading, Symfony and Laravel"
     ]
   }
 }

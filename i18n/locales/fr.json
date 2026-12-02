@@ -381,7 +381,7 @@
     },
     "nervure": {
       "title": "nervure, graphiques SVG open source",
-      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 87 types, cartes, données en temps réel, licence MIT."
+      "description": "nervure : bibliothèque open source de graphiques SVG animés pour React, Next.js, Vue, Svelte, Angular et HTML. 214 graphiques, cartes, données en temps réel, licence MIT."
     }
   },
   "breadcrumb": {
@@ -643,7 +643,7 @@
       "title": "Données en temps réel",
       "text": "Un graphique peut appeler une API à intervalle régulier, ou écouter un flux du serveur ou un WebSocket. Les chiffres ci-dessous sont inventés dans votre navigateur, chaque seconde."
     },
-    "demosTitle": "Quelques-uns des 87 types de graphiques",
+    "demosTitle": "Quelques-uns des 214 graphiques",
     "demos": {
       "price": "Cours de bourse",
       "cpu": "Processeur et mémoire (%)",
@@ -664,7 +664,10 @@
       "pipe": "Tuyaux",
       "pitch": "Terrain et compositions",
       "heart": "Organe : le cœur",
-      "ranking": "Classement"
+      "ranking": "Classement",
+      "gantt": "Gantt et dépendances",
+      "glucose": "Glycémie sur une journée",
+      "metro": "Plan de métro"
     },
     "use": {
       "title": "L'utiliser",
@@ -672,13 +675,14 @@
     },
     "featuresTitle": "Ce qu'elle apporte",
     "features": [
-      "87 types de graphiques ; un seul pèse de 8 à 13 ko compressés, tous ensemble 62 ko",
+      "214 graphiques et cartes ; un seul pèse de 11 à 13 ko compressés, chargé seulement quand il est affiché",
       "Palette, couleurs par nom, thèmes clair et sombre, modifiables à tout moment",
       "Titres, libellés, lignes de repère et annotations",
-      "Export en SVG et en PNG",
+      "Export SVG, PNG, CSV, Markdown et Figma ; rendu SVG côté serveur, sans navigateur",
       "Clavier, lecteurs d'écran et préférence de mouvement réduit respectés",
       "Documentation régénérée à chaque mise à jour du code",
-      "Cartes de 239 pays, tableaux de bord, éditeur en ligne, serveur MCP pour les assistants IA"
+      "Cartes de 239 pays, tableaux de bord, éditeur en ligne, serveur MCP pour les assistants IA",
+      "Courbes liées entre graphiques, axe temporel, lecture au clavier, Symfony et Laravel"
     ]
   }
 }
