@@ -24,4 +24,7 @@ export const nervureDemos: { key: string, spec: ChartSpec }[] = [
   { key: 'pitch', spec: sample('pitch', 3) },
   { key: 'heart', spec: sample('organ', 2) },
   { key: 'ranking', spec: sample('ranking', 4) },
+  { key: 'gantt', spec: sample('gantt', 3) },
+  { key: 'glucose', spec: sample('glucose', 2) },
+  { key: 'metro', spec: sample('metro', 2) },
 ]

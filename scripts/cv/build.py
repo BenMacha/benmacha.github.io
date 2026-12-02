@@ -488,7 +488,7 @@ def edit_text(xml):
 
     own = [
         ("nervure", [(rel("rIdNervureNpm", "https://www.npmjs.com/package/nervure"), "npmjs.com/package/nervure"), (rel("rIdNervureSite", "https://nervure.benmacha.tn"), "nervure.benmacha.tn"), (rel("rIdNervureGit", "https://github.com/BenMacha/nervure"), "github.com/BenMacha/nervure")],
-         "Bibliothèque TypeScript de graphiques SVG animés, sans dépendance : 87 types, cartes du monde et des communes, tableaux de bord, export SVG / PNG / CSV, React, Vue, Svelte, Symfony UX et Laravel, serveur MCP. Licence MIT."),
+         "Bibliothèque TypeScript de graphiques SVG animés, sans dépendance : 214 graphiques, cartes du monde et des communes, tableaux de bord, export SVG / PNG / CSV, React, Vue, Svelte, Symfony et Laravel, rendu côté serveur, serveur MCP. Licence MIT."),
         ("diagram-bundle", [(rel("rIdPkgDiagram", "https://packagist.org/packages/benmacha/diagram-bundle"), "packagist.org/packages/benmacha/diagram-bundle"), (rid_of["Symfony Diagram Bundle"], "github.com/BenMacha/diagram-bundle")],
          "Diagramme entité-relation interactif de Doctrine pour Symfony 5.4 – 7.x : API JSON, studio React, export SVG / PNG / JDL."),
         ("mousetracker", [(rel("rIdPkgMouse", "https://packagist.org/packages/benmacha/mousetracker"), "packagist.org/packages/benmacha/mousetracker"), (rid_of["Symfony Mouse Tracker"], "github.com/BenMacha/mouseTracker")],
