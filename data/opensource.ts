@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-01'
+export const updatedAt = '2026-12-03'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -403,12 +403,23 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/symfony-docs",
+    "number": 23530,
+    "title": "[Workflow] Fix configuration examples",
+    "url": "https://github.com/symfony/symfony-docs/pull/23530",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-02T16:22:50Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:13Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
     "number": 23533,
     "title": "[Lock] Fix the MongoDbStore options precedence and write concern",
     "url": "https://github.com/symfony/symfony-docs/pull/23533",
-    "state": "open",
+    "state": "merged",
     "approved": false,
-    "mergedAt": null,
+    "mergedAt": "2026-12-02T16:16:53Z",
     "closedAt": null,
     "createdAt": "2026-11-30T08:44:32Z"
   },
@@ -417,9 +428,9 @@ export const pullRequests: PullRequest[] = [
     "number": 23532,
     "title": "[Clock] Assign the clock returned by withTimeZone()",
     "url": "https://github.com/symfony/symfony-docs/pull/23532",
-    "state": "open",
+    "state": "merged",
     "approved": false,
-    "mergedAt": null,
+    "mergedAt": "2026-12-02T15:45:08Z",
     "closedAt": null,
     "createdAt": "2026-11-30T08:44:26Z"
   },
@@ -435,15 +446,15 @@ export const pullRequests: PullRequest[] = [
     "createdAt": "2026-11-30T08:44:20Z"
   },
   {
-    "repo": "symfony/symfony-docs",
-    "number": 23530,
-    "title": "[Workflow] Fix configuration examples",
-    "url": "https://github.com/symfony/symfony-docs/pull/23530",
-    "state": "open",
+    "repo": "api-platform/core",
+    "number": 8901,
+    "title": "fix(laravel): return the related item of a BelongsTo link",
+    "url": "https://github.com/api-platform/core/pull/8901",
+    "state": "merged",
     "approved": false,
-    "mergedAt": null,
+    "mergedAt": "2026-12-02T20:37:42Z",
     "closedAt": null,
-    "createdAt": "2026-11-30T08:44:13Z"
+    "createdAt": "2026-11-30T08:57:14Z"
   },
   {
     "repo": "api-platform/core",
@@ -576,17 +587,6 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-11-03T15:04:59Z",
     "closedAt": null,
     "createdAt": "2026-11-01T09:05:47Z"
-  },
-  {
-    "repo": "api-platform/core",
-    "number": 8901,
-    "title": "fix(laravel): return the related item of a BelongsTo link",
-    "url": "https://github.com/api-platform/core/pull/8901",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:57:14Z"
   },
   {
     "repo": "api-platform/api-platform",
@@ -769,10 +769,10 @@ export const pullRequests: PullRequest[] = [
 export const packages: Package[] = [
   {
     "name": "nervure",
-    "description": "Animated SVG charts, maps, diagrams and dashboards for React, Next.js, Vue, Svelte, Angular, Symfony, Laravel and plain HTML. 89 chart types, live data, SVG, PNG and CSV export, no dependency.",
+    "description": "nervure, JavaScript charts for React, Vue, Svelte, Angular and HTML: 230 animated SVG charts, maps and diagrams, live data, dashboards, SVG, PNG and CSV export, no dependency.",
     "url": "https://www.npmjs.com/package/nervure",
-    "repository": "https://github.com/BenMacha/nervure",
-    "downloads": 0,
+    "repository": "https://github.com/nervurejs/nervure",
+    "downloads": 1019,
     "registry": "npm"
   },
   {
@@ -796,7 +796,7 @@ export const packages: Package[] = [
     "description": "A comprehensive Symfony bundle for auditing entity changes with rollback functionality, web interface, and REST API",
     "url": "https://packagist.org/packages/benmacha/audit-bundle",
     "repository": "https://github.com/BenMacha/audit-bundle",
-    "downloads": 7,
+    "downloads": 10,
     "registry": "packagist"
   },
   {
