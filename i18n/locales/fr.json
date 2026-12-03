@@ -164,25 +164,25 @@
       "items": [
         {
           "name": "Pepprio",
-          "icon": "",
+          "icon": "chef-hat",
           "description": "SaaS de gestion des commandes pour restaurants : Uber Eats, Deliveroo, Just Eat et Glovo sur une seule tablette, caisse, écran cuisine, borne et litiges automatiques.",
           "url": "https://www.pepprio.com"
         },
         {
           "name": "OrpiHub",
-          "icon": "",
+          "icon": "house",
           "description": "Plateforme data du réseau ORPI (projet interne) : pilotage commercial, cartographie, exports, audits d'agence et assistant métier IA avec serveur MCP et RAG.",
           "url": "https://www.orpi.com"
         },
         {
           "name": "nervure",
-          "icon": "",
+          "icon": "chart-line",
           "description": "Bibliothèque de graphiques, cartes et diagrammes SVG animés en TypeScript, sans dépendance, pour React, Next.js, Vue, Svelte, Angular ou une simple page HTML. Licence MIT.",
-          "url": "https://github.com/BenMacha/nervure"
+          "url": "https://github.com/nervurejs/nervure"
         },
         {
           "name": "UberEat PHP SDK",
-          "icon": "🍽️",
+          "icon": "burger",
           "description": "SDK PHP pour l'intégration de l'API UberEat",
           "tasks": [
             "Intégration complète de l'API UberEat",
@@ -193,43 +193,43 @@
         },
         {
           "name": "Symfony CRUD Template Bundle",
-          "icon": "🖥",
+          "icon": "monitor",
           "description": "Bundle Symfony pour générer rapidement des interfaces CRUD",
           "url": "https://github.com/BenMacha/Templatebundle"
         },
         {
           "name": "Symfony Mouse Tracker",
-          "icon": "🖱",
+          "icon": "mouse",
           "description": "Bundle pour le suivi des interactions utilisateur",
           "url": "https://github.com/BenMacha/mouseTracker"
         },
         {
           "name": "Symfony Diagram Bundle",
-          "icon": "📊",
+          "icon": "chart-bar",
           "description": "Générateur de diagrammes pour projets Symfony",
           "url": "https://github.com/BenMacha/diagram-bundle"
         },
         {
           "name": "Symfony Audit Bundle",
-          "icon": "",
+          "icon": "clipboard-check",
           "description": "Audit des modifications des entités Doctrine avec retour arrière, interface web et API REST.",
           "url": "https://github.com/BenMacha/audit-bundle"
         },
         {
           "name": "AuthX Bundle",
-          "icon": "",
+          "icon": "fingerprint",
           "description": "Authentification et autorisation pour Symfony : JWT, OpenID Connect, gestion des utilisateurs, journal d'audit et abonnements.",
           "url": "https://github.com/BenMacha/authx-bundle"
         },
         {
           "name": "Omnimail MCP",
-          "icon": "",
+          "icon": "mail",
           "description": "Serveur MCP open source multi-comptes mail (iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), sous Docker, conforme RGPD.",
           "url": "https://github.com/BenMacha/omnimail-mcp"
         },
         {
           "name": "Portfolio benmacha.tn",
-          "icon": "",
+          "icon": "book-open",
           "description": "Ce site : un livre technique trilingue (FR / EN / AR) en Nuxt 3, rendu à l'avance, avec des figures isométriques.",
           "url": "https://github.com/BenMacha/benmacha.github.io"
         }
@@ -293,7 +293,7 @@
       "title": "Centres d'intérêt",
       "items": {
         "sports": {
-          "title": "🏊 Sports",
+          "title": "Sports",
           "items": [
             "Natation",
             "Course",
@@ -302,7 +302,7 @@
           ]
         },
         "associations": {
-          "title": "🌍 Associations",
+          "title": "Associations",
           "items": [
             "Amnesty International",
             "Club de développement local",
@@ -683,6 +683,11 @@
       "Documentation régénérée à chaque mise à jour du code",
       "Cartes de 239 pays, tableaux de bord, éditeur en ligne, serveur MCP pour les assistants IA",
       "Courbes liées entre graphiques, axe temporel, lecture au clavier, Symfony et Laravel"
-    ]
+    ],
+    "icons": {
+      "title": "Les icônes de la famille",
+      "text": "{'@'}nervure/icons : 846 icônes SVG dessinées à la main, en un trait, deux tons ou en couleur, qui s'animent à l'apparition, au survol ou au clic. Sans dépendance, pour HTML, React et Vue. Les icônes de ce site viennent de là.",
+      "link": "Voir les 846 icônes"
+    }
   }
 }

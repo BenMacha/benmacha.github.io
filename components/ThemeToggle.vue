@@ -1,16 +1,17 @@
 <template>
-  <button type="button" class="toggle" :aria-label="$t('theme.toggle')" :title="$t('theme.toggle')" @click="toggle">
+  <button type="button" class="toggle nv-icon-trigger" :aria-label="$t('theme.toggle')" :title="$t('theme.toggle')" @click="toggle">
     <ClientOnly>
-      <svg v-if="isDark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
-      <svg v-else width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></svg>
+      <NvIcon :key="isDark ? 'sun' : 'moon'" :name="isDark ? 'sun' : 'moon'" :size="18" :stroke-width="1.8" animate="load" />
       <template #fallback>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+        <NvIcon name="sun" :size="18" :stroke-width="1.8" />
       </template>
     </ClientOnly>
   </button>
 </template>
 
 <script setup lang="ts">
+import { NvIcon } from '@nervure/icons/vue'
+
 const colorMode = useColorMode()
 const isDark = computed(() => colorMode.value === 'dark')
 

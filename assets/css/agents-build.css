@@ -586,6 +586,12 @@ html.ab-loading {
   outline-offset: 2px;
 }
 
+.ab-status__sound {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .ab-status__sound.is-locked {
   background: #3d8bff;
   color: #fff;

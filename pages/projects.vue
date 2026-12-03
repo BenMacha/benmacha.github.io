@@ -3,9 +3,12 @@
     <SectionTitle page :title="$t('projects.github.title')" :subtitle="$t('intro.projects')" />
 
     <ol class="projects" data-build-stage>
-      <li v-for="(project, i) in projects" :key="project.url" v-reveal="i" class="project card" data-build>
+      <li v-for="(project, i) in projects" :key="project.url" v-reveal="i" class="project card nv-icon-trigger" data-build>
         <span class="project__num mono">3.{{ i + 1 }}</span>
-        <h2 class="project__name">{{ project.name }}</h2>
+        <h2 class="project__name">
+          <NvIcon v-if="project.icon" :name="project.icon as IconName" :size="22" variant="duo" animate="hover" class="project__icon" />
+          {{ project.name }}
+        </h2>
         <p class="project__desc">{{ project.description }}</p>
         <ul v-if="project.tasks.length" class="bullets">
           <li v-for="task in project.tasks" :key="task">{{ task }}</li>
@@ -22,6 +25,7 @@
 </template>
 
 <script setup lang="ts">
+import { NvIcon, type IconName } from '@nervure/icons/vue'
 import { projectStacks } from '~/data/projects'
 
 const { t } = useI18n()
@@ -56,7 +60,15 @@ usePageSeo({
   color: var(--red-ink);
 }
 
+.project__icon {
+  flex: none;
+  --nv-icon-accent: var(--red-ink);
+}
+
 .project__name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin: 0;
   font-size: 24px;
   line-height: 1.2;

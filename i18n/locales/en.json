@@ -164,25 +164,25 @@
       "items": [
         {
           "name": "Pepprio",
-          "icon": "",
+          "icon": "chef-hat",
           "description": "Order management SaaS for restaurants: Uber Eats, Deliveroo, Just Eat and Glovo on a single tablet, POS, kitchen display, kiosk and automatic disputes.",
           "url": "https://www.pepprio.com"
         },
         {
           "name": "OrpiHub",
-          "icon": "",
+          "icon": "house",
           "description": "ORPI network data platform (internal project): sales steering, mapping, exports, agency audits and an AI business assistant with an MCP server and RAG.",
           "url": "https://www.orpi.com"
         },
         {
           "name": "nervure",
-          "icon": "",
+          "icon": "chart-line",
           "description": "Animated SVG charts, maps and diagrams in TypeScript, without dependency, for React, Next.js, Vue, Svelte, Angular or a plain HTML page. MIT license.",
-          "url": "https://github.com/BenMacha/nervure"
+          "url": "https://github.com/nervurejs/nervure"
         },
         {
           "name": "UberEat PHP SDK",
-          "icon": "🍽️",
+          "icon": "burger",
           "description": "PHP SDK for UberEat API integration",
           "tasks": [
             "Complete UberEat API integration",
@@ -193,43 +193,43 @@
         },
         {
           "name": "Symfony CRUD Template Bundle",
-          "icon": "🖥",
+          "icon": "monitor",
           "description": "Bundle for quickly generating CRUD interfaces",
           "url": "https://github.com/BenMacha/Templatebundle"
         },
         {
           "name": "Symfony Mouse Tracker",
-          "icon": "🖱",
+          "icon": "mouse",
           "description": "Bundle for tracking user interactions",
           "url": "https://github.com/BenMacha/mouseTracker"
         },
         {
           "name": "Symfony Diagram Bundle",
-          "icon": "📊",
+          "icon": "chart-bar",
           "description": "Diagram generator for Symfony projects",
           "url": "https://github.com/BenMacha/diagram-bundle"
         },
         {
           "name": "Symfony Audit Bundle",
-          "icon": "",
+          "icon": "clipboard-check",
           "description": "Audits Doctrine entity changes with rollback, a web interface and a REST API.",
           "url": "https://github.com/BenMacha/audit-bundle"
         },
         {
           "name": "AuthX Bundle",
-          "icon": "",
+          "icon": "fingerprint",
           "description": "Authentication and authorization for Symfony: JWT, OpenID Connect, user management, audit logging and subscriptions.",
           "url": "https://github.com/BenMacha/authx-bundle"
         },
         {
           "name": "Omnimail MCP",
-          "icon": "",
+          "icon": "mail",
           "description": "Open source multi-account mail MCP server (iCloud, Gmail, Outlook, Yahoo, Proton, Infomaniak, IMAP), with Docker, GDPR compliant.",
           "url": "https://github.com/BenMacha/omnimail-mcp"
         },
         {
           "name": "Portfolio benmacha.tn",
-          "icon": "",
+          "icon": "book-open",
           "description": "This site: a trilingual (FR / EN / AR) technical book in Nuxt 3, prerendered, with isometric figures.",
           "url": "https://github.com/BenMacha/benmacha.github.io"
         }
@@ -293,7 +293,7 @@
       "title": "Interests",
       "items": {
         "sports": {
-          "title": "🏊 Sports",
+          "title": "Sports",
           "items": [
             "Swimming",
             "Running",
@@ -302,7 +302,7 @@
           ]
         },
         "associations": {
-          "title": "🌍 Associations",
+          "title": "Associations",
           "items": [
             "Amnesty International",
             "Local Development Club",
@@ -683,6 +683,11 @@
       "Documentation rebuilt at each code update",
       "Maps of 239 countries, dashboards, an online editor, an MCP server for AI assistants",
       "Linked cursors, time axis, keyboard reading, Symfony and Laravel"
-    ]
+    ],
+    "icons": {
+      "title": "The icons of the family",
+      "text": "{'@'}nervure/icons: 846 hand-drawn SVG icons, one-colour, two-tone or full colour, that animate on load, on hover or on click. No dependency, for HTML, React and Vue. The icons of this site come from there.",
+      "link": "See the 846 icons"
+    }
   }
 }

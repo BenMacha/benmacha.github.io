@@ -14,7 +14,7 @@
         :aria-label="$t('book.menu')"
         @click="menuOpen = !menuOpen"
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" /></svg>
+        <NvIcon :name="menuOpen ? 'close' : 'menu'" :size="20" :stroke-width="1.8" />
       </button>
 
       <div id="site-menu" class="menu">
@@ -39,6 +39,7 @@
 </template>
 
 <script setup lang="ts">
+import { NvIcon } from '@nervure/icons/vue'
 import { chapters } from '~/data/site'
 
 const route = useRoute()

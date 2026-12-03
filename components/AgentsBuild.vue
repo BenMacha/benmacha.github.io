@@ -28,6 +28,7 @@
           :title="t('agentsBuild.sound.key')"
           @click="toggleSound"
         >
+          <NvIcon :name="soundState === 'off' ? 'volume-off' : 'volume'" :size="14" :animate="soundState === 'on' ? 'load' : 'none'" />
           {{ soundLabel }}
         </button>
         <button v-if="state.phase === 'building'" type="button" class="ab-status__speed" :title="t('agentsBuild.speed')" @click="cycleSpeed">
@@ -46,6 +47,7 @@
  * element is the root): on every load of the page, never with reduced motion.
  * Mark sections with `data-build-stage` and blocks with `data-build` (see useAgentsBuild).
  */
+import { NvIcon } from '@nervure/icons/vue'
 import { prefersReducedMotion } from '~/composables/useMotion'
 import { AGENTS, createAgentsBuild, type AgentsBuildState } from '~/composables/useAgentsBuild'
 import { createBuildSound, type BuildSound, type SoundState } from '~/composables/useBuildSound'
@@ -77,9 +79,9 @@ let pillTimer = 0
 let sound: BuildSound | null = null
 
 const soundLabel = computed(() => {
-  if (soundState.value === 'off') return `🔇 ${t('agentsBuild.sound.off')}`
-  if (soundState.value === 'locked') return `🔈 ${t('agentsBuild.sound.tap')}`
-  return `🔊 ${t('agentsBuild.sound.on')}`
+  if (soundState.value === 'off') return t('agentsBuild.sound.off')
+  if (soundState.value === 'locked') return t('agentsBuild.sound.tap')
+  return t('agentsBuild.sound.on')
 })
 
 /** One sound engine for the whole visit, so audio stays unlocked across pages */

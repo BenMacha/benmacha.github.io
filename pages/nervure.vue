@@ -3,9 +3,9 @@
     <ChapterHead :title="$t('nervure.title')" :lead="$t('nervure.lead')" :eyebrow-text="$t('nervure.eyebrow')" />
 
     <p class="links">
-      <a href="https://nervure.benmacha.tn" target="_blank" rel="noopener" class="btn">{{ $t('nervure.docs') }} ↗</a>
-      <a href="https://nervure.benmacha.tn/editor" target="_blank" rel="noopener" class="btn btn--ghost">{{ $t('nervure.playground') }} ↗</a>
-      <a href="https://github.com/BenMacha/nervure" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+      <a href="https://nervurejs.github.io" target="_blank" rel="noopener" class="btn">{{ $t('nervure.docs') }} ↗</a>
+      <a href="https://nervurejs.github.io/editor" target="_blank" rel="noopener" class="btn btn--ghost">{{ $t('nervure.playground') }} ↗</a>
+      <a href="https://github.com/nervurejs/nervure" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
     </p>
 
     <section class="block" aria-labelledby="nv-live">
@@ -22,6 +22,19 @@
       <div class="grid" style="--min: 300px">
         <NervureDemo v-for="demo in demos" :key="demo.key" :title="$t(`nervure.demos.${demo.key}`)" :spec="demo.spec" />
       </div>
+    </section>
+
+    <section class="block" aria-labelledby="nv-icons">
+      <h2 id="nv-icons" class="block__title">{{ $t('nervure.icons.title') }}</h2>
+      <p class="block__text">{{ $t('nervure.icons.text') }}</p>
+      <ul class="icon-strip" aria-hidden="true">
+        <li v-for="name in iconStrip" :key="name" class="nv-icon-trigger" :title="name">
+          <NvIcon :name="name" :size="36" variant="color" animate="hover" />
+        </li>
+      </ul>
+      <p class="links">
+        <a href="https://nervurejs.github.io/icons/" target="_blank" rel="noopener" class="btn btn--ghost">{{ $t('nervure.icons.link') }} ↗</a>
+      </p>
     </section>
 
     <section class="block" aria-labelledby="nv-use">
@@ -41,12 +54,15 @@
 
 <script setup lang="ts">
 import type { ChartSpec } from 'nervure'
+import { NvIcon, type IconName } from '@nervure/icons/vue'
 import NervureDemo from '~/components/open-source/NervureDemo.vue'
 import { nervureDemos } from '~/data/nervure'
 
 const { t, tm, rt } = useI18n()
 const localePath = useLocalePath()
 const demos = nervureDemos
+/** A few icons of @nervure/icons, one per family. */
+const iconStrip: IconName[] = ['server', 'terminal', 'cloud-server', 'chart-line', 'house', 'rocket', 'heart-pulse', 'swimming', 'cutlery', 'sun', 'wallet', 'shield-check']
 const features = computed(() => (tm('nervure.features') as unknown[]).map(f => rt(f as any)))
 
 const priceSpec: ChartSpec = { type: 'xy', categories: [], series: [{ name: 'Price', data: [], curve: 'smooth', dots: false }] }
@@ -94,9 +110,9 @@ useHead(() => ({
       '@type': 'SoftwareSourceCode',
       'name': 'nervure',
       'description': t('seo.nervure.description'),
-      'url': 'https://nervure.benmacha.tn',
+      'url': 'https://nervurejs.github.io',
       'mainEntityOfPage': `${SITE_URL}${localePath('/nervure')}`,
-      'codeRepository': 'https://github.com/BenMacha/nervure',
+      'codeRepository': 'https://github.com/nervurejs/nervure',
       'programmingLanguage': 'TypeScript',
       'license': 'https://opensource.org/licenses/MIT',
       'author': { '@id': PERSON_ID },
@@ -106,6 +122,24 @@ useHead(() => ({
 </script>
 
 <style scoped>
+.icon-strip {
+  list-style: none;
+  margin: 18px 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.icon-strip li {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;

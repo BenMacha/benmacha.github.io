@@ -27,8 +27,11 @@
     <section class="stack" data-build-stage>
       <h2 class="subtitle" data-build><span class="mono">6.3</span> {{ $t('education.interests.title') }}</h2>
       <div class="grid" style="--min: 280px; gap: 18px">
-        <article v-for="(interest, i) in interests" :key="interest.title" v-reveal="i" class="entry card" data-build>
-          <h3 class="entry__title">{{ interest.title }}</h3>
+        <article v-for="(interest, i) in interests" :key="interest.title" v-reveal="i" class="entry card nv-icon-trigger" data-build>
+          <h3 class="entry__title interest__title">
+            <NvIcon :name="interestIcons[i] ?? 'sparkles'" :size="20" variant="duo" animate="hover" class="interest__icon" />
+            {{ interest.title }}
+          </h3>
           <div class="tags">
             <span v-for="item in interest.items" :key="item" class="tag">{{ item }}</span>
           </div>
@@ -43,6 +46,10 @@
 </template>
 
 <script setup lang="ts">
+import { NvIcon, type IconName } from '@nervure/icons/vue'
+
+/** Same order as education.interests.items: sports, associations. */
+const interestIcons: IconName[] = ['swimming', 'globe']
 const { t } = useI18n()
 const { education, internships, interests } = useResume()
 
@@ -54,6 +61,17 @@ usePageSeo({
 </script>
 
 <style scoped>
+.interest__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.interest__icon {
+  flex: none;
+  --nv-icon-accent: var(--red-ink);
+}
+
 .education {
   display: flex;
   flex-direction: column;
