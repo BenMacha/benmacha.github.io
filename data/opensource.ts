@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-03'
+export const updatedAt = '2026-12-04'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -403,6 +403,17 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/symfony-docs",
+    "number": 23531,
+    "title": "[Scheduler] Fix some code examples",
+    "url": "https://github.com/symfony/symfony-docs/pull/23531",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-03T07:20:11Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T08:44:20Z"
+  },
+  {
+    "repo": "symfony/symfony-docs",
     "number": 23530,
     "title": "[Workflow] Fix configuration examples",
     "url": "https://github.com/symfony/symfony-docs/pull/23530",
@@ -433,17 +444,6 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-12-02T15:45:08Z",
     "closedAt": null,
     "createdAt": "2026-11-30T08:44:26Z"
-  },
-  {
-    "repo": "symfony/symfony-docs",
-    "number": 23531,
-    "title": "[Scheduler] Fix some code examples",
-    "url": "https://github.com/symfony/symfony-docs/pull/23531",
-    "state": "open",
-    "approved": true,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-30T08:44:20Z"
   },
   {
     "repo": "api-platform/core",
@@ -769,10 +769,10 @@ export const pullRequests: PullRequest[] = [
 export const packages: Package[] = [
   {
     "name": "nervure",
-    "description": "nervure, JavaScript charts for React, Vue, Svelte, Angular and HTML: 230 animated SVG charts, maps and diagrams, live data, dashboards, SVG, PNG and CSV export, no dependency.",
+    "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 1019,
+    "downloads": 2143,
     "registry": "npm"
   },
   {
