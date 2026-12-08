@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-07'
+export const updatedAt = '2026-12-08'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -384,11 +384,110 @@ export const pullRequests: PullRequest[] = [
     "number": 3076,
     "title": "[Platform][Anthropic] Throw ContentFilterException when a response is refused before any text",
     "url": "https://github.com/symfony/ai/pull/3076",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-07T20:16:45Z",
+    "closedAt": null,
+    "createdAt": "2026-11-30T07:11:08Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3114,
+    "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
+    "url": "https://github.com/symfony/ai/pull/3114",
     "state": "open",
     "approved": false,
     "mergedAt": null,
     "closedAt": null,
-    "createdAt": "2026-11-30T07:11:08Z"
+    "createdAt": "2026-12-08T10:18:15Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3113,
+    "title": "[MCP Bundle] Keep an explicit null for nullable string options",
+    "url": "https://github.com/symfony/ai/pull/3113",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-08T10:11:22Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3112,
+    "title": "[Platform][Generic] Read a streamed tool call name defensively and accept it from a later chunk",
+    "url": "https://github.com/symfony/ai/pull/3112",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-08T10:02:27Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3110,
+    "title": "[Platform][Ollama] Keep requests below a configured endpoint path prefix",
+    "url": "https://github.com/symfony/ai/pull/3110",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T21:50:45Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3109,
+    "title": "[Platform][Ollama] Set the total token usage from the prompt and completion counts",
+    "url": "https://github.com/symfony/ai/pull/3109",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T21:48:31Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3108,
+    "title": "[Platform][Generic] Complete the streamed reasoning before a tool call starts",
+    "url": "https://github.com/symfony/ai/pull/3108",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T21:46:56Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3107,
+    "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
+    "url": "https://github.com/symfony/ai/pull/3107",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T21:37:44Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3106,
+    "title": "[Platform] Describe a string-keyed array as a JSON object in the JSON Schema factory",
+    "url": "https://github.com/symfony/ai/pull/3106",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T20:59:39Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3105,
+    "title": "[Platform] Fix mixed property producing a null-only type in the JSON Schema factory",
+    "url": "https://github.com/symfony/ai/pull/3105",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-07T20:56:24Z"
   },
   {
     "repo": "symfony/ai",
