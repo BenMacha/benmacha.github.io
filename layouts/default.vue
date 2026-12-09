@@ -6,6 +6,7 @@
       <slot />
     </main>
     <AppFooter />
+    <ClientOnly><PixelCat /></ClientOnly>
   </div>
 </template>
 
