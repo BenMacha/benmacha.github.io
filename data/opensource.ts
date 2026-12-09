@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-08'
+export const updatedAt = '2026-12-09'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -389,6 +389,28 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-12-07T20:16:45Z",
     "closedAt": null,
     "createdAt": "2026-11-30T07:11:08Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3116,
+    "title": "[Platform][Generic] Keep the error message of a string error and map 403/404/422",
+    "url": "https://github.com/symfony/ai/pull/3116",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-08T11:04:49Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3115,
+    "title": "[Platform][Ollama] Skip a model with an unsupported capability instead of breaking getModels()",
+    "url": "https://github.com/symfony/ai/pull/3115",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-08T10:42:44Z"
   },
   {
     "repo": "symfony/ai",
@@ -688,6 +710,17 @@ export const pullRequests: PullRequest[] = [
     "createdAt": "2026-11-01T09:05:47Z"
   },
   {
+    "repo": "api-platform/core",
+    "number": 8967,
+    "title": "fix(jsonapi): honor serialization groups in the generated JSON Schema",
+    "url": "https://github.com/api-platform/core/pull/8967",
+    "state": "open",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": null,
+    "createdAt": "2026-12-08T11:22:36Z"
+  },
+  {
     "repo": "api-platform/api-platform",
     "number": 3023,
     "title": "fix: print the release version",
@@ -871,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 2850,
+    "downloads": 2937,
     "registry": "npm"
   },
   {
@@ -879,7 +912,7 @@ export const packages: Package[] = [
     "description": "Interactive Doctrine entity diagram for Symfony: JSON API + React studio usable from Twig, plain JS, React and Vue.",
     "url": "https://packagist.org/packages/benmacha/diagram-bundle",
     "repository": "https://github.com/BenMacha/diagram-bundle",
-    "downloads": 64,
+    "downloads": 65,
     "registry": "packagist"
   },
   {
