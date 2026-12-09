@@ -1,55 +1,66 @@
 <template>
-  <button
-    type="button"
+  <canvas
+    ref="canvas"
     class="pixel-cat"
-    :aria-label="'Miaou'"
+    :class="{ flipped: dir < 0 }"
+    :style="{ left: `${x}px` }"
+    role="img"
+    aria-label="Miaou"
     title="Miaou !"
-    :style="catStyle"
     @click="addHeart"
   />
-  <span v-for="h in hearts" :key="h" class="pixel-cat-heart" aria-hidden="true" :style="{ left: `${state.x + SIZE / 2 - 8}px` }">❤️</span>
+  <span v-for="h in hearts" :key="h" class="pixel-cat-heart" aria-hidden="true" :style="{ left: `${x + 10}px` }">❤️</span>
 </template>
 
 <script setup lang="ts">
-// Pixel cat walking along the bottom of every page (sprite after lesvlogsdundev.com, royalty free). Its position is
-// kept in localStorage so it carries on from page to page; a click sends a heart up. Sits still with reduced motion.
-const SIZE = 48
-const SHEET_W = 611
-const SHEET_H = 1216
-const SCALE = (SIZE * 4) / SHEET_W
+// Pixel cat walking along the bottom of every page, drawn like the cat of lesvlogsdundev.com (cat-wp, royalty-free
+// sprite): a 300 × 150 canvas shown at 45 × 45 px, the sheet drawn at 1400 × 1400 and shifted frame by frame every
+// 100 ms, 2 px per step. Walks with the walk-right row (flipped when going left), rests with the grooming row after a
+// random number of steps (30 to 200), turns around at the edges. Position kept in localStorage; a click sends a heart.
 const KEY = 'pixel-cat-x'
-const FRAME_MS = 120
+const canvas = ref<HTMLCanvasElement | null>(null)
+const x = ref(0)
+const dir = ref<1 | -1>(1)
+const hearts = ref<number[]>([])
+let timer: ReturnType<typeof setTimeout> | undefined
+let walking = true
+let steps = 0
+let maxSteps = 30 + Math.random() * 170
+let frameX = 0
+const img = new Image()
 
-const readX = (): number => {
-  try { const v = Number(localStorage.getItem(KEY)); return Number.isFinite(v) && v > 0 ? v : 40 } catch { return 40 }
+function tick() {
+  const c = canvas.value
+  const ctx = c?.getContext('2d')
+  if (!c || !ctx) return
+  // Brain: turn around at the edges, alternate walking and resting
+  steps++
+  if (x.value > window.innerWidth - 20 - 45) { steps = 0; walking = true; dir.value = -1 }
+  if (x.value < 0) { steps = 0; walking = true; dir.value = 1 }
+  if (steps > maxSteps) { steps = 0; walking = !walking; maxSteps = 30 + Math.random() * 170 }
+  if (walking) {
+    x.value += 2 * dir.value
+    if (steps % 20 === 0) { try { localStorage.setItem(KEY, String(x.value)) } catch { /* storage unavailable */ } }
+  }
+  ctx.clearRect(0, 0, c.width, c.height)
+  if (frameX > 1200) frameX = 0
+  ctx.drawImage(img, -frameX, walking ? -160 : -900, 1400, 1400)
+  frameX += 365
+  timer = setTimeout(tick, 100)
 }
 
-const state = ref<CatState>(initialCat(40))
-const hearts = ref<number[]>([])
-let timer: ReturnType<typeof setInterval> | undefined
-
 onMounted(() => {
-  state.value = initialCat(readX())
-  if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
-    state.value = { ...state.value, mode: 'rest', rest: 'sit', frame: 3 }
-    return
+  try { const v = parseInt(localStorage.getItem(KEY) ?? '', 10); x.value = Number.isNaN(v) ? 0 : v } catch { x.value = 0 }
+  img.onload = () => {
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      canvas.value?.getContext('2d')?.drawImage(img, 0, -900, 1400, 1400)
+      return
+    }
+    tick()
   }
-  let n = 0
-  timer = setInterval(() => {
-    state.value = nextCat(state.value, window.innerWidth, SIZE)
-    if (++n % 20 === 0) { try { localStorage.setItem(KEY, String(Math.round(state.value.x))) } catch { /* storage unavailable */ } }
-  }, FRAME_MS)
+  img.src = '/images/pixel-cat.png'
 })
-onBeforeUnmount(() => clearInterval(timer))
-
-const catStyle = computed(() => {
-  const [col, row] = catCell(state.value)
-  return {
-    transform: `translateX(${state.value.x}px)`,
-    backgroundSize: `${SHEET_W * SCALE}px ${SHEET_H * SCALE}px`,
-    backgroundPosition: `${-col * (SHEET_W / 4) * SCALE}px ${-row * (SHEET_H / 8) * SCALE}px`,
-  }
-})
+onBeforeUnmount(() => clearTimeout(timer))
 
 function addHeart() {
   const id = Date.now()
@@ -60,17 +71,18 @@ function addHeart() {
 
 <style scoped>
 .pixel-cat {
+  display: block;
   position: fixed;
-  left: 0;
   bottom: -4px;
   z-index: 60;
-  width: 48px;
-  height: 48px;
-  padding: 0;
-  border: 0;
+  width: 45px;
+  height: 45px;
   cursor: pointer;
-  background: url('/images/pixel-cat.png') no-repeat transparent;
-  image-rendering: pixelated;
+  transition: 0.2s transform ease-in-out;
+}
+
+.flipped {
+  transform: scaleX(-1);
 }
 
 .pixel-cat-heart {
