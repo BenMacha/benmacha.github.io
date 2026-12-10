@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-09'
+export const updatedAt = '2026-12-10'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -714,10 +714,10 @@ export const pullRequests: PullRequest[] = [
     "number": 8967,
     "title": "fix(jsonapi): honor serialization groups in the generated JSON Schema",
     "url": "https://github.com/api-platform/core/pull/8967",
-    "state": "open",
+    "state": "closed",
     "approved": false,
     "mergedAt": null,
-    "closedAt": null,
+    "closedAt": "2026-12-10T10:08:49Z",
     "createdAt": "2026-12-08T11:22:36Z"
   },
   {
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 2937,
+    "downloads": 2960,
     "registry": "npm"
   },
   {
