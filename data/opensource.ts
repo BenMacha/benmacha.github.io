@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-13'
+export const updatedAt = '2026-12-14'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -403,17 +403,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3115,
-    "title": "[Platform][Ollama] Skip a model with an unsupported capability instead of breaking getModels()",
-    "url": "https://github.com/symfony/ai/pull/3115",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-08T10:42:44Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3114,
     "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
     "url": "https://github.com/symfony/ai/pull/3114",
@@ -521,6 +510,17 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3115,
+    "title": "[Platform][Ollama] Skip a model with an unsupported capability instead of breaking getModels()",
+    "url": "https://github.com/symfony/ai/pull/3115",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-13T21:09:39Z",
+    "createdAt": "2026-12-08T10:42:44Z"
   },
   {
     "repo": "symfony/symfony-docs",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3020,
+    "downloads": 3025,
     "registry": "npm"
   },
   {
