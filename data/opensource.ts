@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3112,
+    "downloads": 3118,
     "registry": "npm"
   },
   {
