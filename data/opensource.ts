@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-16'
+export const updatedAt = '2026-12-17'
 
 export const pullRequests: PullRequest[] = [
   {
