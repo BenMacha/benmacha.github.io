@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-17'
+export const updatedAt = '2026-12-18'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -392,17 +392,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3116,
-    "title": "[Platform][Generic] Keep the error message of a string error and map 403/404/422",
-    "url": "https://github.com/symfony/ai/pull/3116",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-08T11:04:49Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3114,
     "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
     "url": "https://github.com/symfony/ai/pull/3114",
@@ -458,17 +447,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3108,
-    "title": "[Platform][Generic] Complete the streamed reasoning before a tool call starts",
-    "url": "https://github.com/symfony/ai/pull/3108",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T21:46:56Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3107,
     "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
     "url": "https://github.com/symfony/ai/pull/3107",
@@ -510,6 +488,28 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3116,
+    "title": "[Platform][Generic] Keep the error message of a string error and map 403/404/422",
+    "url": "https://github.com/symfony/ai/pull/3116",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-17T13:07:24Z",
+    "createdAt": "2026-12-08T11:04:49Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3108,
+    "title": "[Platform][Generic] Complete the streamed reasoning before a tool call starts",
+    "url": "https://github.com/symfony/ai/pull/3108",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-17T13:07:22Z",
+    "createdAt": "2026-12-07T21:46:56Z"
   },
   {
     "repo": "symfony/ai",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3118,
+    "downloads": 3157,
     "registry": "npm"
   },
   {
