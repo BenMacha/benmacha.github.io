@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-20'
+export const updatedAt = '2026-12-21'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -458,28 +458,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3106,
-    "title": "[Platform] Describe a string-keyed array as a JSON object in the JSON Schema factory",
-    "url": "https://github.com/symfony/ai/pull/3106",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T20:59:39Z"
-  },
-  {
-    "repo": "symfony/ai",
-    "number": 3105,
-    "title": "[Platform] Fix mixed property producing a null-only type in the JSON Schema factory",
-    "url": "https://github.com/symfony/ai/pull/3105",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T20:56:24Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3074,
     "title": "[Platform][Anthropic] Add claude-fable-5-2 to the model catalog",
     "url": "https://github.com/symfony/ai/pull/3074",
@@ -488,6 +466,28 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3105,
+    "title": "[Platform] Fix mixed property producing a null-only type in the JSON Schema factory",
+    "url": "https://github.com/symfony/ai/pull/3105",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-20T11:45:22Z",
+    "createdAt": "2026-12-07T20:56:24Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3106,
+    "title": "[Platform] Describe a string-keyed array as a JSON object in the JSON Schema factory",
+    "url": "https://github.com/symfony/ai/pull/3106",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-20T11:45:20Z",
+    "createdAt": "2026-12-07T20:59:39Z"
   },
   {
     "repo": "symfony/ai",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3219,
+    "downloads": 3227,
     "registry": "npm"
   },
   {
