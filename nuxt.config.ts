@@ -139,6 +139,8 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    // Static demo in public/construction: keep the worker out of it, and its files out of the 100-rule limit of _routes.json
+    cloudflare: { pages: { routes: { exclude: ['/construction/*'] } } },
     prerender: {
       routes: [
         ...[...pagePaths, ...articlePaths].flatMap(path => LOCALES.map(locale => localize(path, locale))),
