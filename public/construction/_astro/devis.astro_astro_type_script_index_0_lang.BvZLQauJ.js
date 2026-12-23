@@ -1,0 +1,2 @@
+var e=document.querySelector(`#devis`);e?.addEventListener(`submit`,t=>{t.preventDefault();let n=new FormData(e),r=[...new Set(n.keys())].map(e=>`${e} : ${n.getAll(e).join(`, `)}`);location.href=`mailto:${e.dataset.email}?subject=Demande%20de%20devis&body=${encodeURIComponent(r.join(`\r
+`))}`});

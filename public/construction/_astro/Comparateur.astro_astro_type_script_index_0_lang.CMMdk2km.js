@@ -1,0 +1,1 @@
+document.querySelectorAll(`.compare`).forEach(e=>{let t=e.querySelector(`input`);t.addEventListener(`input`,()=>e.style.setProperty(`--p`,t.value+`%`))});
