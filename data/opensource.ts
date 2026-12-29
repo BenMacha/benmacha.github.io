@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-28'
+export const updatedAt = '2026-12-29'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -425,28 +425,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3110,
-    "title": "[Platform][Ollama] Keep requests below a configured endpoint path prefix",
-    "url": "https://github.com/symfony/ai/pull/3110",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T21:50:45Z"
-  },
-  {
-    "repo": "symfony/ai",
-    "number": 3109,
-    "title": "[Platform][Ollama] Set the total token usage from the prompt and completion counts",
-    "url": "https://github.com/symfony/ai/pull/3109",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T21:48:31Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3107,
     "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
     "url": "https://github.com/symfony/ai/pull/3107",
@@ -466,6 +444,28 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3110,
+    "title": "[Platform][Ollama] Keep requests below a configured endpoint path prefix",
+    "url": "https://github.com/symfony/ai/pull/3110",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-28T19:46:26Z",
+    "createdAt": "2026-12-07T21:50:45Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3109,
+    "title": "[Platform][Ollama] Set the total token usage from the prompt and completion counts",
+    "url": "https://github.com/symfony/ai/pull/3109",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-28T19:46:24Z",
+    "createdAt": "2026-12-07T21:48:31Z"
   },
   {
     "repo": "symfony/ai",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3341,
+    "downloads": 3355,
     "registry": "npm"
   },
   {
