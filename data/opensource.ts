@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-30'
+export const updatedAt = '2026-12-31'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -425,25 +425,25 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3107,
-    "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
-    "url": "https://github.com/symfony/ai/pull/3107",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-07T21:37:44Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3074,
     "title": "[Platform][Anthropic] Add claude-fable-5-2 to the model catalog",
     "url": "https://github.com/symfony/ai/pull/3074",
-    "state": "open",
+    "state": "closed",
     "approved": false,
     "mergedAt": null,
-    "closedAt": null,
+    "closedAt": "2026-12-31T02:44:42Z",
     "createdAt": "2026-11-30T06:52:37Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3107,
+    "title": "[Platform][Codex] Carry the turn.failed reason in the process failure exception",
+    "url": "https://github.com/symfony/ai/pull/3107",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-31T02:44:39Z",
+    "createdAt": "2026-12-07T21:37:44Z"
   },
   {
     "repo": "symfony/ai",
@@ -744,6 +744,17 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "caddyserver/caddy",
+    "number": 8342,
+    "title": "fastcgi: fail the request when a param name cannot fit in a record",
+    "url": "https://github.com/caddyserver/caddy/pull/8342",
+    "state": "merged",
+    "approved": false,
+    "mergedAt": "2026-12-31T10:46:31Z",
+    "closedAt": null,
+    "createdAt": "2026-11-03T07:44:05Z"
+  },
+  {
+    "repo": "caddyserver/caddy",
     "number": 8343,
     "title": "caddyhttp: lower-case path patterns with placeholders at request time",
     "url": "https://github.com/caddyserver/caddy/pull/8343",
@@ -807,17 +818,6 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": "2026-11-03T06:58:01Z",
     "closedAt": null,
     "createdAt": "2026-11-01T09:28:30Z"
-  },
-  {
-    "repo": "caddyserver/caddy",
-    "number": 8342,
-    "title": "fastcgi: fail the request when a param name cannot fit in a record",
-    "url": "https://github.com/caddyserver/caddy/pull/8342",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-11-03T07:44:05Z"
   },
   {
     "repo": "caddyserver/caddy",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3369,
+    "downloads": 3374,
     "registry": "npm"
   },
   {
