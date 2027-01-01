@@ -123,7 +123,7 @@ export const organizations: Organization[] = [
 ]
 
 // <generated> — written by scripts/update-opensource.mjs, do not edit by hand
-export const updatedAt = '2026-12-31'
+export const updatedAt = '2027-01-01'
 
 export const pullRequests: PullRequest[] = [
   {
@@ -392,17 +392,6 @@ export const pullRequests: PullRequest[] = [
   },
   {
     "repo": "symfony/ai",
-    "number": 3114,
-    "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
-    "url": "https://github.com/symfony/ai/pull/3114",
-    "state": "open",
-    "approved": false,
-    "mergedAt": null,
-    "closedAt": null,
-    "createdAt": "2026-12-08T10:18:15Z"
-  },
-  {
-    "repo": "symfony/ai",
     "number": 3113,
     "title": "[MCP Bundle] Keep an explicit null for nullable string options",
     "url": "https://github.com/symfony/ai/pull/3113",
@@ -422,6 +411,17 @@ export const pullRequests: PullRequest[] = [
     "mergedAt": null,
     "closedAt": null,
     "createdAt": "2026-12-08T10:02:27Z"
+  },
+  {
+    "repo": "symfony/ai",
+    "number": 3114,
+    "title": "[Platform][Codex][ClaudeCode] Refuse an image or audio message instead of dropping it",
+    "url": "https://github.com/symfony/ai/pull/3114",
+    "state": "closed",
+    "approved": false,
+    "mergedAt": null,
+    "closedAt": "2026-12-31T16:39:15Z",
+    "createdAt": "2026-12-08T10:18:15Z"
   },
   {
     "repo": "symfony/ai",
@@ -904,7 +904,7 @@ export const packages: Package[] = [
     "description": "The nervure family in one package: animated SVG charts, maps and diagrams (@nervure/chart) and animated SVG icons (@nervure/icons), for React, Vue, Svelte, Angular and HTML. No code of its own, no other dependency.",
     "url": "https://www.npmjs.com/package/nervure",
     "repository": "https://github.com/nervurejs/nervure",
-    "downloads": 3374,
+    "downloads": 3386,
     "registry": "npm"
   },
   {
